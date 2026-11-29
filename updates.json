@@ -701,8 +701,140 @@
     },
     {
       "order": 6,
-      "released": false,
-      "date": "2026-11-28T00:00:00+01:00"
+      "released": true,
+      "id": "mist",
+      "name": "Mist",
+      "summary": "",
+      "date": "2026-11-28T00:00:00+01:00",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-11-28T00:00:00+01:00",
+          "title": "",
+          "notes": "",
+          "changes": [
+            {
+              "type": "changed",
+              "text": "Now the Twilight of the Void raises the mist, reducing the vision range by 95%"
+            },
+            {
+              "type": "changed",
+              "text": "Now the Twilight of the Void lasts for 6 hours"
+            },
+            {
+              "type": "changed",
+              "text": "Now the Twilight of the Void increases all damage by 25%"
+            },
+            {
+              "type": "changed",
+              "text": "Now burning, poison, freezing and slowness are considered vulnerable effects",
+              "details": [
+                "Entities affected by vulnerable effects receive 25% extra damage"
+              ]
+            },
+            {
+              "type": "removed",
+              "text": "Mithril can no longer be obtained"
+            },
+            {
+              "type": "removed",
+              "text": "Blocks that emit light can no longer be crafted"
+            },
+            {
+              "type": "changed",
+              "text": "Now Skeleton Mages and Archmages spawn around the world"
+            },
+            {
+              "group": "Mithril Ingots, Tools and Weapons",
+              "changes": [
+                {
+                  "type": "added",
+                  "text": "Mithril ingots, tools and weapons have been unlocked!",
+                  "details": [
+                    "Every Mithril ingot, tool and weapon is considered a special item"
+                  ]
+                },
+                {
+                  "type": "added",
+                  "text": "Mithril ingots can be obtained in loot chests inside the Guttering Hollows",
+                  "details": [
+                    "Coffer quests of level 4 and 5 can also drop them"
+                  ]
+                },
+                {
+                  "type": "added",
+                  "text": "Every Adamantite tool and weapon can be upgraded to Mithril tier with",
+                  "details": [
+                    "x1 Mithril Ingot",
+                    "x5 Void Hearts",
+                    "x1 Voidtaken Grizzly Hide"
+                  ]
+                }
+              ]
+            },
+            {
+              "group": "Cursed Skeleton Archers",
+              "changes": [
+                {
+                  "type": "added",
+                  "text": "Cursed Skeleton Archers have arrived",
+                  "details": [
+                    "All of them have 25 base physical damage and 150 max HP",
+                    "They spawn on the surface of the Echoes of Orbis"
+                  ]
+                },
+                {
+                  "type": "added",
+                  "text": "Cursed Fire Skeleton: shoots fire arrows that deal 50 fire damage over 5 seconds"
+                },
+                {
+                  "type": "added",
+                  "text": "Cursed Frozen Skeleton: shoots freezing arrows that slow you down by 50% for 10 seconds"
+                },
+                {
+                  "type": "added",
+                  "text": "Cursed Poisonous Skeleton: shoots poisonous arrows that deal 72 poison damage over 30 seconds"
+                },
+                {
+                  "type": "added",
+                  "text": "Cursed Darkness Skeleton: shoots dark imbued arrows that apply darkness for 10 seconds"
+                },
+                {
+                  "type": "added",
+                  "text": "Cursed Explosive Skeleton: shoots explosive arrows with 75 physical damage and a 5 block radius"
+                }
+              ]
+            },
+            {
+              "group": "Amulet of Clarity",
+              "changes": [
+                {
+                  "type": "added",
+                  "text": "The Amulet of Clarity has been unlocked!",
+                  "details": [
+                    "The amulet is considered a special item"
+                  ]
+                },
+                {
+                  "type": "added",
+                  "text": "Can be obtained from a Cursed Skeleton with a 5% chance"
+                },
+                {
+                  "type": "added",
+                  "text": "Consuming the amulet will break the Curse of Mist",
+                  "details": [
+                    "The Curse of Mist slows you down by 50%"
+                  ]
+                },
+                {
+                  "type": "added",
+                  "text": "The curse will take effect next week"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "order": 7,
