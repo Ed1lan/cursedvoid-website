@@ -188,7 +188,7 @@
     "name": "Gamelord",
     "player-icon": "Heads/GameLord-headshot.png",
     "dead": true,
-    "death-clip": "",
+    "death-clip": "https://www.youtube.com/watch?v=MCwOaD3t1ys",
     "death-text": "Died by Explosive White Cloth",
     "player-image": "AliveImage/Gamelord_Alive_Player.png",
     "socials": {
