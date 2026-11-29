@@ -286,9 +286,9 @@
   {
     "name": "Kaupenjoe",
     "player-icon": "Heads/Kaupenjoe-headshot.png",
-    "dead": false,
-    "death-clip": "",
-    "death-text": "",
+    "dead": true,
+    "death-clip": "https://x.com/cursedvoidhytl/status/2126763425493618937?a=OPhAtYgul8CVGFQ4guo&s=20",
+    "death-text": "Died by Gobliterator MKIIII",
     "player-image": "AliveImage/Kaupenjoe_Alive_Player.png",
     "socials": {
       "youtube": "https://www.youtube.com/@Kaupenjoe/live",
@@ -476,9 +476,9 @@
   {
     "name": "Nitr0",
     "player-icon": "Heads/NiTR0-headshot.png",
-    "dead": false,
+    "dead": true,
     "death-clip": "",
-    "death-text": "",
+    "death-text": "Died by Gobliterator MKIIII",
     "player-image": "AliveImage/Nitr0_Alive_Player.png",
     "socials": {
       "youtube": "https://www.youtube.com/@NiTRi0UX/live",
@@ -514,9 +514,9 @@
   {
     "name": "Orex",
     "player-icon": "Heads/Orex-headshot.png",
-    "dead": false,
-    "death-clip": "",
-    "death-text": "",
+    "dead": true,
+    "death-clip": "https://x.com/cursedvoidhytl/status/2126764397960032338?a=T4yOT2TmINjL-D6axQ0&s=20",
+    "death-text": "Died from falling",
     "player-image": "AliveImage/Orex_Alive_Player.png",
     "socials": {
       "youtube": "https://youtube.com/@orex888",
