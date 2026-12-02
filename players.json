@@ -163,9 +163,9 @@
   {
     "name": "Farren",
     "player-icon": "Heads/Farren-headshot.png",
-    "dead": false,
+    "dead": true,
     "death-clip": "",
-    "death-text": "",
+    "death-text": "Died by Cursed Fire Skeleton Archer",
     "player-image": "AliveImage/Farren_Alive.png",
     "socials": {
       "youtube": "https://www.youtube.com/@FarrensTale/live",
