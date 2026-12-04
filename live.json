@@ -1,8 +1,11 @@
 {
-  "checked": "2026-12-04T18:30:16+00:00",
+  "checked": "2026-12-04T18:45:17+00:00",
   "live": {
     "Cytrus": [
       "twitch"
+    ],
+    "NandaPlay": [
+      "youtube"
     ]
   }
 }
