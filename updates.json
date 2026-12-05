@@ -838,12 +838,152 @@
             }
           ]
         }
-      ]
+      ],
+      "download": {
+        "url": "https://www.curseforge.com/hytale/mods/the-curse-of-the-void-mist",
+        "date": "2026-12-05T00:00:00+01:00"
+      }
     },
     {
       "order": 7,
-      "released": false,
-      "date": "2026-12-05T00:00:00+01:00"
+      "released": true,
+      "id": "whispers",
+      "name": "Whispers",
+      "summary": "",
+      "date": "2026-12-05T00:00:00+01:00",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-12-05T00:00:00+01:00",
+          "title": "",
+          "notes": "",
+          "changes": [
+            {
+              "type": "changed",
+              "text": "Now the Twilight of the Void lasts for 9 hours"
+            },
+            {
+              "type": "removed",
+              "text": "Crops no longer give drops"
+            },
+            {
+              "type": "removed",
+              "text": "Entities no longer drop hide"
+            },
+            {
+              "type": "removed",
+              "text": "Creatures of the void no longer drop Void Hearts"
+            },
+            {
+              "type": "changed",
+              "text": "Now creatures of the void spawn in oceans"
+            },
+            {
+              "type": "changed",
+              "text": "Now players lose 50 max health"
+            },
+            {
+              "type": "changed",
+              "text": "Now you drown twice as fast"
+            },
+            {
+              "type": "changed",
+              "text": "Now Pterodactyls are aggressive and shoot fire balls"
+            },
+            {
+              "type": "changed",
+              "text": "Now dinosaurs spawn on the surface of Zone 4"
+            },
+            {
+              "group": "Amulet of Serenity",
+              "changes": [
+                {
+                  "type": "added",
+                  "text": "The Amulet of Serenity has been unlocked!",
+                  "details": [
+                    "The amulet is considered a special item"
+                  ]
+                },
+                {
+                  "type": "added",
+                  "text": "Can be dropped by any aggressive dinosaur",
+                  "details": [
+                    "Pterodactyls drop it with a 5% chance",
+                    "Raptors drop it with a 5% chance",
+                    "Rexes drop it with a 15% chance"
+                  ]
+                },
+                {
+                  "type": "added",
+                  "text": "Consuming the amulet will break the Curse of Whispers",
+                  "details": [
+                    "The Curse of Whispers deals 5 physical damage every second"
+                  ]
+                },
+                {
+                  "type": "added",
+                  "text": "The curse will take effect next week"
+                }
+              ]
+            },
+            {
+              "group": "Random Effects",
+              "changes": [
+                {
+                  "type": "changed",
+                  "text": "Now any goblin, kweebec, spider, rat and creature of the void spawns with 3 to 5 random effects from this list",
+                  "details": [
+                    "Bless of Power 5: x2.25 damage",
+                    "Bless of Speed 5: +350% speed",
+                    "Bless of Vitality 5: x2 max health",
+                    "Bless of Regeneration 2: 10% max HP / 5 seconds",
+                    "Bless of Protection 3: 15% damage reduction",
+                    "Bless of Fire: fire immunity",
+                    "Curse of Slowness: 50% movement reduction",
+                    "Curse of Goliath 2: x2 size",
+                    "Curse of the Diminute 2: -50% size"
+                  ]
+                },
+                {
+                  "type": "changed",
+                  "text": "Some entities are adjusted to this list as explained in previous weeks"
+                }
+              ]
+            },
+            {
+              "group": "Crystalized Potion",
+              "changes": [
+                {
+                  "type": "added",
+                  "text": "The Crystalized Potion has been unlocked!",
+                  "details": [
+                    "The Crystalized Potion is considered a special item"
+                  ]
+                },
+                {
+                  "type": "added",
+                  "text": "Grants 25 max health permanently"
+                },
+                {
+                  "type": "added",
+                  "text": "Can be crafted in the Alchemist Bench with",
+                  "details": [
+                    "2 Gaia's Blessing Potions",
+                    "100 Purple Crystals",
+                    "25 Void Crystal Shards",
+                    "100 Gold Bars",
+                    "100 Silver Bars"
+                  ]
+                },
+                {
+                  "type": "added",
+                  "text": "Can only be consumed once"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "order": 8,
