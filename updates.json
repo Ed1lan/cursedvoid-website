@@ -983,12 +983,119 @@
             }
           ]
         }
-      ]
+      ],
+      "download": {
+        "url": "https://www.curseforge.com/hytale/mods/the-curse-of-the-void-whispers",
+        "date": "2026-12-12T00:00:00+01:00"
+      }
     },
     {
       "order": 8,
-      "released": false,
-      "date": "2026-12-12T00:00:00+01:00"
+      "released": true,
+      "id": "doom",
+      "name": "Doom",
+      "summary": "",
+      "date": "2026-12-12T00:00:00+01:00",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-12-12T00:00:00+01:00",
+          "title": "",
+          "notes": "",
+          "changes": [
+            {
+              "type": "changed",
+              "text": "Players without a team regroup by bed distance"
+            },
+            {
+              "type": "changed",
+              "text": "Now the Twilight of the Void lasts for 12 hours"
+            },
+            {
+              "type": "changed",
+              "text": "Now mobs spawn regardless of the time of day"
+            },
+            {
+              "type": "changed",
+              "text": "Bats are now Wraith Lanterns"
+            },
+            {
+              "type": "changed",
+              "text": "Now sheep lambs turn into a random sheep"
+            },
+            {
+              "type": "removed",
+              "text": "Mithril armor can no longer be obtained"
+            },
+            {
+              "type": "changed",
+              "text": "Now the Void Fiend spawns in the Echoes of Orbis"
+            },
+            {
+              "type": "changed",
+              "text": "Now runes have double the cooldown"
+            },
+            {
+              "type": "changed",
+              "text": "Now runes cost double the mana"
+            },
+            {
+              "group": "Amulet of Light",
+              "changes": [
+                {
+                  "type": "added",
+                  "text": "The Amulet of Light has been unlocked!",
+                  "details": [
+                    "The amulet is considered a special item"
+                  ]
+                },
+                {
+                  "type": "added",
+                  "text": "Can be dropped by the Twins of Doom with a 5% chance"
+                },
+                {
+                  "type": "added",
+                  "text": "Consuming the amulet will break the Curse of Doom",
+                  "details": [
+                    "The Curse of Doom slows you down by 50% and applies blindness"
+                  ]
+                },
+                {
+                  "type": "added",
+                  "text": "The curse will take effect next week"
+                }
+              ]
+            },
+            {
+              "group": "Twins of Doom",
+              "changes": [
+                {
+                  "type": "changed",
+                  "text": "The Twins of Doom can now spawn in every zone, including the Guttering Hollows",
+                  "details": [
+                    "Both twins have 100 HP"
+                  ]
+                },
+                {
+                  "type": "changed",
+                  "text": "Twin of Light: a white flying skeleton head",
+                  "details": [
+                    "Shoots very fast projectiles that slow you down by 75% for 5 seconds"
+                  ]
+                },
+                {
+                  "type": "changed",
+                  "text": "Twin of Darkness: a burnt flying skeleton head",
+                  "details": [
+                    "Shoots projectiles that explode on impact",
+                    "Breaks every block on impact and applies darkness for 10 seconds if you survive"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "order": 9,
