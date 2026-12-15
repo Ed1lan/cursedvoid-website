@@ -666,9 +666,9 @@
   {
     "name": "Scarforges",
     "player-icon": "Heads/ScarForges-headshot.png",
-    "dead": false,
-    "death-clip": "",
-    "death-text": "",
+    "dead": true,
+    "death-clip": "https://x.com/cursedvoidhytl/status/2132850215619100875?s=20",
+    "death-text": "Died by Twin of Darkness",
     "player-image": "AliveImage/Scarforges_Alive.png",
     "socials": {
       "youtube": "https://www.youtube.com/@ScarForges/live",
