@@ -4,7 +4,7 @@
     "player-icon": "Heads/aemilius-headshot.png",
     "dead": true,
     "death-clip": "https://x.com/cursedvoidhytl/status/2129014438959194459?a=KynUfARqemEQy90AxCc&s=20",
-    "death-text": "Died by Goblin Lobber",
+    "death-text": "Died to Goblin Lobber",
     "player-image": "AliveImage/Aemilius_Alive_Player.png",
     "socials": {
       "youtube": "https://www.youtube.com/@mr.aemilius/live",
@@ -26,9 +26,9 @@
   {
     "name": "Beatrix",
     "player-icon": "Heads/Beatrix-headshot.png",
-    "dead": false,
+    "dead": true,
     "death-clip": "",
-    "death-text": "",
+    "death-text": "Died to Eye of the Void",
     "player-image": "AliveImage/Beatrix_Alive_Player.png",
     "socials": {
       "youtube": "https://www.youtube.com/@8eatrix/live",
@@ -52,7 +52,7 @@
     "player-icon": "Heads/Cabe-headshot.png",
     "dead": true,
     "death-clip": "https://x.com/Cabeisgone/status/2114067572601823570?s=20",
-    "death-text": "Died by Goblin",
+    "death-text": "Died to Goblin",
     "player-image": "AliveImage/Cabe_Alive_Player.png",
     "socials": {
       "youtube": "https://www.youtube.com/@Cabeisgone/live",
@@ -128,7 +128,7 @@
     "player-icon": "Heads/Dwarf-headshot.png",
     "dead": true,
     "death-clip": "https://x.com/cursedvoidhytl/status/2115064352525160615?a=JXC2Ikl2aksdr88QSRc&s=20",
-    "death-text": "Died by Voidtaken Goblin",
+    "death-text": "Died to Voidtaken Goblin",
     "player-image": "AliveImage/Dwarf_Alive_Player.png",
     "socials": {
       "x": "https://x.com/JackGamesFTW"
@@ -152,7 +152,7 @@
     "player-icon": "Heads/emi-headshot.png",
     "dead": true,
     "death-clip": "https://x.com/zymymarhytl/status/2120554714681295170?a=mF6gFvDb0GFEnBuY8YU&s=20",
-    "death-text": "Died by Explosive White Cloth",
+    "death-text": "Died to Explosive White Cloth",
     "player-image": "AliveImage/Emi_Alive_Player.png",
     "socials": {
       "youtube": "https://www.youtube.com/@zymymar/live",
@@ -165,7 +165,7 @@
     "player-icon": "Heads/Farren-headshot.png",
     "dead": true,
     "death-clip": "https://x.com/cursedvoidhytl/status/2128141772543115463?a=39rj9DNL1dnAjR7dzTo&s=20",
-    "death-text": "Died by Cursed Fire Skeleton Archer",
+    "death-text": "Died to Cursed Fire Skeleton Archer",
     "player-image": "AliveImage/Farren_Alive.png",
     "socials": {
       "youtube": "https://www.youtube.com/@FarrensTale/live",
@@ -177,7 +177,7 @@
     "player-icon": "Heads/FoxyCCA-headshot.png",
     "dead": true,
     "death-clip": "https://x.com/cursedvoidhytl/status/2133188961313108345?s=20",
-    "death-text": "Died by Twin of Darkness",
+    "death-text": "Died to Twin of Darkness",
     "player-image": "AliveImage/FoxyCCA_Alive_Player.png",
     "socials": {
       "youtube": "https://www.youtube.com/@FoxyCCA/live",
@@ -189,7 +189,7 @@
     "player-icon": "Heads/GameLord-headshot.png",
     "dead": true,
     "death-clip": "https://www.youtube.com/watch?v=MCwOaD3t1ys",
-    "death-text": "Died by Explosive White Cloth",
+    "death-text": "Died to Explosive White Cloth",
     "player-image": "AliveImage/Gamelord_Alive_Player.png",
     "socials": {
       "youtube": "https://youtube.com/@gamelords_tale/live",
@@ -214,7 +214,7 @@
     "player-icon": "Heads/Hawkon-headshot.png",
     "dead": true,
     "death-clip": "",
-    "death-text": "Died by Scarak",
+    "death-text": "Died to Scarak",
     "player-image": "AliveImage/Hawkon_Alive_Player.png",
     "socials": {
       "youtube": "https://www.youtube.com/@Hawkon/live",
@@ -226,7 +226,7 @@
     "player-icon": "Heads/Hugo-headshot.png",
     "dead": true,
     "death-clip": "https://x.com/HugoTrork/status/2115106140128227553?s=20",
-    "death-text": "Died by Skeleton Ranger",
+    "death-text": "Died to Skeleton Ranger",
     "player-image": "AliveImage/Hugo_Alive_Player.png",
     "socials": {
       "youtube": "https://www.youtube.com/@hugotrork/live",
@@ -239,7 +239,7 @@
     "player-icon": "Heads/Hutz-headshot.png",
     "dead": true,
     "death-clip": "https://x.com/cursedvoidhytl/status/2122793420427296890?a=HWLpgydh89UlNQ2gmtc&s=20",
-    "death-text": "Died by Eye of the Void",
+    "death-text": "Died to Eye of the Void",
     "player-image": "AliveImage/Hutz_Alive_Player.png",
     "socials": {
       "youtube": "https://www.youtube.com/@hutzhytale/live",
@@ -264,7 +264,7 @@
     "player-icon": "Heads/Ikari-headshot.png",
     "dead": true,
     "death-clip": "https://www.twitch.tv/ikarifish/clip/JollyHedonisticAniseNinjaGrumpy-Po2wQ022a-cLoi1I",
-    "death-text": "Died by Void Fiend",
+    "death-text": "Died to Void Fiend",
     "player-image": "AliveImage/Ikari_Alive_Player.png",
     "socials": {
       "youtube": "https://www.youtube.com/@Ikarichi/live",
@@ -288,7 +288,7 @@
     "player-icon": "Heads/Kaupenjoe-headshot.png",
     "dead": true,
     "death-clip": "https://x.com/cursedvoidhytl/status/2126763425493618937?a=OPhAtYgul8CVGFQ4guo&s=20",
-    "death-text": "Died by Gobliterator MKIIII",
+    "death-text": "Died to Gobliterator MKIIII",
     "player-image": "AliveImage/Kaupenjoe_Alive_Player.png",
     "socials": {
       "youtube": "https://www.youtube.com/@Kaupenjoe/live",
@@ -327,7 +327,7 @@
     "player-icon": "Heads/Lordimass-headshot.png",
     "dead": true,
     "death-clip": "https://x.com/cursedvoidhytl/status/2116891448184299827?a=YPybN3C125P2DqhJDq4&s=20",
-    "death-text": "Died by Burnt Skeleton Alchemist",
+    "death-text": "Died to Burnt Skeleton Alchemist",
     "player-image": "AliveImage/Lordimass_Alive_Player.png",
     "socials": {
       "youtube": "https://youtube.com/@lordimass/live",
@@ -340,7 +340,7 @@
     "player-icon": "Heads/Lucent-headshot.png",
     "dead": true,
     "death-clip": "https://x.com/cursedvoidhytl/status/2129015062014644679?a=30AF8iwyVBYd_NwPkQs&s=20",
-    "death-text": "Died by Goblin Lobber",
+    "death-text": "Died to Goblin Lobber",
     "player-image": "AliveImage/Lucent_Alive_Player.png",
     "socials": {
       "youtube": "https://www.youtube.com/@LucentAzxiar/live",
@@ -352,7 +352,7 @@
     "player-icon": "Heads/Madcow-headshot.png",
     "dead": true,
     "death-clip": "https://x.com/cursedvoidhytl/status/2114425315632017413?s=20",
-    "death-text": "Died by Outlander Berserker",
+    "death-text": "Died to Outlander Berserker",
     "player-image": "AliveImage/Madcow_Alive_Player.png",
     "socials": {
       "youtube": "https://www.youtube.com/@MadcowTV/live",
@@ -378,7 +378,7 @@
     "player-icon": "Heads/Mazeriio-headshot.png",
     "dead": true,
     "death-clip": "https://x.com/cursedvoidhytl/status/2116512788071772641?a=pKZDAsxzUKvfZ3CZ7ZY&s=20",
-    "death-text": "Died by Undead Pig",
+    "death-text": "Died to Undead Pig",
     "player-image": "AliveImage/Mazeriio_Alive_Player.png",
     "socials": {
       "youtube": "https://youtube.com/@Mazeriio/live",
@@ -453,7 +453,7 @@
     "player-icon": "Heads/NandaPlay-headshot.png",
     "dead": true,
     "death-clip": "https://x.com/cursedvoidhytl/status/2128982965027807336?a=Mac4VW1CEVXUFtebOSI&s=20",
-    "death-text": "Died by Eye of the Void",
+    "death-text": "Died to Eye of the Void",
     "player-image": "AliveImage/NandaPlay_Alive_Player.png",
     "socials": {
       "youtube": "https://www.youtube.com/@NandaPlayHytale/live",
@@ -478,7 +478,7 @@
     "player-icon": "Heads/NiTR0-headshot.png",
     "dead": true,
     "death-clip": "https://x.com/cursedvoidhytl/status/2127017598453719459?a=gyQaiTptg9eMRBYGMSw&s=20",
-    "death-text": "Died by Gobliterator MKIIII",
+    "death-text": "Died to Gobliterator MKIIII",
     "player-image": "AliveImage/Nitr0_Alive_Player.png",
     "socials": {
       "youtube": "https://www.youtube.com/@NiTRi0UX/live",
@@ -490,7 +490,7 @@
     "player-icon": "Heads/Oatman5000-headshot.png",
     "dead": true,
     "death-clip": "",
-    "death-text": "Died by Snapdragon",
+    "death-text": "Died to Snapdragon",
     "player-image": "AliveImage/Oatman5000_Alive_Player.png",
     "socials": {
       "youtube": "https://youtube.com/@oatman5000/live",
@@ -578,7 +578,7 @@
     "player-icon": "Heads/Preston-headshot.png",
     "dead": true,
     "death-clip": "https://x.com/cursedvoidhytl/status/2116894711655116909?a=HmoykSS0RJNQBqfNeSQ&s=20",
-    "death-text": "Died by Burnt Skeleton Alchemist",
+    "death-text": "Died to Burnt Skeleton Alchemist",
     "player-image": "AliveImage/Preston_Alive_Player.png",
     "socials": {
       "youtube": "https://www.youtube.com/@OrbisArchitect/live",
@@ -668,7 +668,7 @@
     "player-icon": "Heads/ScarForges-headshot.png",
     "dead": true,
     "death-clip": "https://x.com/cursedvoidhytl/status/2132850215619100875?s=20",
-    "death-text": "Died by Twin of Darkness",
+    "death-text": "Died to Twin of Darkness",
     "player-image": "AliveImage/Scarforges_Alive.png",
     "socials": {
       "youtube": "https://www.youtube.com/@ScarForges/live",
@@ -680,7 +680,7 @@
     "player-icon": "Heads/Silo-headshot.png",
     "dead": true,
     "death-clip": "https://x.com/cursedvoidhytl/status/2116297013574668589?a=hq9DvQverA-RATIQrvI&s=20",
-    "death-text": "Died by Goblin Burner",
+    "death-text": "Died to Goblin Burner",
     "player-image": "AliveImage/SiloMagma_Alive_Player.png",
     "socials": {
       "youtube": "https://www.youtube.com/@SiloMagma/live",
@@ -744,7 +744,7 @@
     "player-icon": "Heads/TheDragonFox-headshot.png",
     "dead": true,
     "death-clip": "https://x.com/cursedvoidhytl/status/2119654664518115431?a=Sf6XeU5n_3wKRXxfmPY&s=20",
-    "death-text": "Died by Explosive White Cloth",
+    "death-text": "Died to Explosive White Cloth",
     "player-image": "AliveImage/TheDragonFox_Alive_Player.png",
     "socials": {
       "youtube": "https://www.youtube.com/@TheDragonFoxYT/live",
@@ -756,7 +756,7 @@
     "player-icon": "Heads/Xspree-headshot.png",
     "dead": true,
     "death-clip": "https://x.com/cursedvoidhytl/status/2131550782923178287?s=20",
-    "death-text": "Died by Black Sheep",
+    "death-text": "Died to Black Sheep",
     "player-image": "AliveImage/Xspree_Alive_Player.png",
     "socials": {
       "youtube": "https://www.youtube.com/channel/UCFbspKx1vSB9kGCYH_Ehq5Q/live",
