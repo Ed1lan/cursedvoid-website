@@ -1095,12 +1095,228 @@
             }
           ]
         }
-      ]
+      ],
+      "download": {
+        "url": "https://www.curseforge.com/hytale/mods/the-curse-of-the-void-doom",
+        "date": "2026-12-19T00:00:00+01:00"
+      }
     },
     {
       "order": 9,
-      "released": false,
-      "date": "2026-12-19T00:00:00+01:00"
+      "released": true,
+      "id": "hollow",
+      "name": "Hollow",
+      "summary": "",
+      "date": "2026-12-19T00:00:00+01:00",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-12-19T00:00:00+01:00",
+          "title": "",
+          "notes": "",
+          "changes": [
+            {
+              "type": "changed",
+              "text": "Now the Twilight of the Void lasts for 24 hours"
+            },
+            {
+              "type": "changed",
+              "text": "Now Elite Skeletons spawn in the Echoes of Orbis"
+            },
+            {
+              "type": "changed",
+              "text": "Now you drown twice as fast"
+            },
+            {
+              "type": "changed",
+              "text": "Now players lose 45 max health permanently"
+            },
+            {
+              "type": "changed",
+              "text": "Now all bears are Voidtaken"
+            },
+            {
+              "type": "changed",
+              "text": "Dinosaurs have learnt to swim and now spawn all around the Echoes of Orbis"
+            },
+            {
+              "type": "changed",
+              "text": "Now creatures with effects have from 4 to 5"
+            },
+            {
+              "type": "changed",
+              "text": "Now breaking blocks without an Onyxium tool applies 5 seconds of darkness"
+            },
+            {
+              "type": "changed",
+              "text": "Now aggressive dinosaurs have increased attack speed",
+              "details": [
+                "Change suggested by @Sophie__Stone0"
+              ]
+            },
+            {
+              "group": "Cursed Vitality Potion",
+              "changes": [
+                {
+                  "type": "added",
+                  "text": "The Cursed Vitality Potion has been unlocked!",
+                  "details": [
+                    "The Cursed Vitality Potion is considered a special item"
+                  ]
+                },
+                {
+                  "type": "added",
+                  "text": "Grants 30 max health permanently",
+                  "details": [
+                    "Can only be consumed once"
+                  ]
+                },
+                {
+                  "type": "added",
+                  "text": "Twins of Doom drop it with a 20% chance"
+                }
+              ]
+            },
+            {
+              "group": "Cursed Goblin Burner",
+              "changes": [
+                {
+                  "type": "added",
+                  "text": "Spawns in the caves of the Guttering Hollows"
+                },
+                {
+                  "type": "added",
+                  "text": "Fires purple fire that burns, dealing 6 fire damage per second",
+                  "details": [
+                    "The purple fire also slows you down by 50%"
+                  ]
+                }
+              ]
+            },
+            {
+              "group": "Amulet of the Universe",
+              "changes": [
+                {
+                  "type": "added",
+                  "text": "The Amulet of the Universe has been unlocked!",
+                  "details": [
+                    "The amulet is considered a special item"
+                  ]
+                },
+                {
+                  "type": "added",
+                  "text": "Can be dropped by the Cursed Goblin Burner with a 15% chance"
+                },
+                {
+                  "type": "added",
+                  "text": "Consuming the amulet will break the Curse of Hollow",
+                  "details": [
+                    "The Curse of Hollow deals 20 physical damage per second"
+                  ]
+                },
+                {
+                  "type": "added",
+                  "text": "The curse will take effect next week"
+                }
+              ]
+            },
+            {
+              "group": "Onyxium Tier",
+              "changes": [
+                {
+                  "type": "added",
+                  "text": "Onyxium tier has been unlocked!",
+                  "details": [
+                    "Everything in the tier is considered a special item"
+                  ]
+                },
+                {
+                  "type": "added",
+                  "text": "Onyxium Ingots can be obtained from:",
+                  "details": [
+                    "Goblin Glutton: 1 ingot with a 25% chance",
+                    "Feastmaster: 1-2 ingots with a 50% chance",
+                    "Tier 5 Coffer quests: can drop 1-2 ingots"
+                  ]
+                },
+                {
+                  "type": "added",
+                  "text": "Mithril tools, weapons and shield can be upgraded with:",
+                  "details": [
+                    "1 Onyxium Ingot",
+                    "20 Void Crystal Shards",
+                    "1 Voidtaken Grizzly Hide"
+                  ]
+                },
+                {
+                  "type": "added",
+                  "text": "Mithril armor can be upgraded with:",
+                  "details": [
+                    "1 Onyxium Ingot",
+                    "20 Void Crystal Shards",
+                    "1 Voidtaken Grizzly Hide"
+                  ]
+                },
+                {
+                  "type": "added",
+                  "text": "The Onyxium Shield does not consume stamina when wielded and is way more effective at blocking attacks"
+                }
+              ]
+            },
+            {
+              "group": "Onyxium Armor",
+              "changes": [
+                {
+                  "type": "added",
+                  "text": "Onyxium Helmet",
+                  "details": [
+                    "+30 max health",
+                    "+13 max mana",
+                    "16% physical resistance",
+                    "16% projectile resistance",
+                    "25% drowning resistance",
+                    "10% projectile damage"
+                  ]
+                },
+                {
+                  "type": "added",
+                  "text": "Onyxium Chestplate",
+                  "details": [
+                    "+30 max health",
+                    "+16 max mana",
+                    "16% physical resistance",
+                    "16% projectile resistance",
+                    "25% elemental resistance",
+                    "100% knockback resistance"
+                  ]
+                },
+                {
+                  "type": "added",
+                  "text": "Onyxium Gauntlets",
+                  "details": [
+                    "+30 max health",
+                    "+29 max mana",
+                    "16% physical resistance",
+                    "16% projectile resistance",
+                    "15% physical damage"
+                  ]
+                },
+                {
+                  "type": "added",
+                  "text": "Onyxium Leggings",
+                  "details": [
+                    "+30 max health",
+                    "+22 max mana",
+                    "16% physical resistance",
+                    "16% projectile resistance",
+                    "25% fall resistance"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "order": 10,
