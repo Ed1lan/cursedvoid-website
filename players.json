@@ -200,7 +200,7 @@
     "name": "Gnormal",
     "player-icon": "Heads/Gnormal-headshot.png",
     "dead": true,
-    "death-clip": "",
+    "death-clip": "https://x.com/cursedvoidhytl/status/2138479676876320994?s=20",
     "death-text": "Died to Twin of Darkness",
     "player-image": "AliveImage/Gnormal_Alive_Player.png",
     "socials": {
@@ -716,9 +716,9 @@
   {
     "name": "Taf",
     "player-icon": "Heads/Taf-headshot.png",
-    "dead": false,
+    "dead": true,
     "death-clip": "",
-    "death-text": "",
+    "death-text": "Died to Goblin Lobber",
     "player-image": "AliveImage/Taf_Alive_Player.png",
     "socials": {
       "twitch": "https://www.twitch.tv/tafthepenguin",
