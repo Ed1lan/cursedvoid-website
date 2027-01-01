@@ -1316,12 +1316,162 @@
             }
           ]
         }
-      ]
+      ],
+      "download": {
+        "url": "https://www.curseforge.com/hytale/mods/the-curse-of-the-void-hollow",
+        "date": "2026-12-26T00:00:00+01:00"
+      }
     },
     {
       "order": 10,
-      "released": false,
-      "date": "2027-01-02T00:00:00+01:00"
+      "released": true,
+      "id": "fracture",
+      "name": "Fracture",
+      "summary": "",
+      "date": "2027-01-02T00:00:00+01:00",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2027-01-02T00:00:00+01:00",
+          "title": "",
+          "notes": "",
+          "changes": [
+            {
+              "type": "changed",
+              "text": "Now the Twilight of the Void lasts for 300 hours"
+            },
+            {
+              "type": "changed",
+              "text": "Now the white sheep shoots hook chains to nearby entities when it explodes"
+            },
+            {
+              "type": "changed",
+              "text": "Now the green sheep deals 50 poison base damage"
+            },
+            {
+              "type": "changed",
+              "text": "Now the red sheep deals 50 fire base damage"
+            },
+            {
+              "type": "changed",
+              "text": "Now the cyan sheep deals 50 ice base damage"
+            },
+            {
+              "type": "changed",
+              "text": "Now sheep can spawn on any block"
+            },
+            {
+              "type": "changed",
+              "text": "Now all goblins have a 5% chance to spawn another goblin when they die",
+              "details": [
+                "Bosses included"
+              ]
+            },
+            {
+              "type": "changed",
+              "text": "Void anomalies explode with the power of a black sheep when they die",
+              "details": [
+                "Their base size alters the power of the explosion"
+              ]
+            },
+            {
+              "type": "changed",
+              "text": "Now the Cursed Goblin Burner spawns in caves of the Echoes of Orbis and on the surface of Zone 4"
+            },
+            {
+              "group": "Cursed Skeleton Warriors",
+              "changes": [
+                {
+                  "type": "added",
+                  "text": "Cursed Skeleton Warriors have arrived!"
+                },
+                {
+                  "type": "added",
+                  "text": "Fire Skeleton Warrior",
+                  "details": [
+                    "200 max health",
+                    "Its flame sword sets you on fire and deals 42 physical damage"
+                  ]
+                },
+                {
+                  "type": "added",
+                  "text": "Frozen Skeleton Warrior",
+                  "details": [
+                    "175 max health",
+                    "Its frozen sword slows you down and deals 42 physical damage"
+                  ]
+                },
+                {
+                  "type": "added",
+                  "text": "Rotten Skeleton Warrior",
+                  "details": [
+                    "200 max health",
+                    "Immune to poison",
+                    "Its Thorium battleaxe poisons you and deals 42 physical damage"
+                  ]
+                },
+                {
+                  "type": "added",
+                  "text": "Doomed Skeleton Warrior",
+                  "details": [
+                    "450 max health",
+                    "Its doomed battleaxe deals 120 physical damage"
+                  ]
+                },
+                {
+                  "type": "added",
+                  "text": "Airbinder Skeleton",
+                  "details": [
+                    "150 max health",
+                    "Its copper mace deals 42 physical damage and has significant knockback"
+                  ]
+                }
+              ]
+            },
+            {
+              "group": "Born of Thunder",
+              "changes": [
+                {
+                  "type": "added",
+                  "text": "Spawns with a 25% chance after a Twin of Doom is killed"
+                },
+                {
+                  "type": "added",
+                  "text": "Shoots electrifying projectiles that stun for 1.5 seconds"
+                }
+              ]
+            },
+            {
+              "group": "Lightning Seal Amulet",
+              "changes": [
+                {
+                  "type": "added",
+                  "text": "The Lightning Seal Amulet has been unlocked!",
+                  "details": [
+                    "The amulet is considered a special item"
+                  ]
+                },
+                {
+                  "type": "added",
+                  "text": "Can be dropped by the Born of Thunder with a 50% chance"
+                },
+                {
+                  "type": "added",
+                  "text": "Consuming the amulet will break the Curse of Fracture",
+                  "details": [
+                    "The Curse of Fracture deals 5 execution damage every 3 seconds",
+                    "It also reduces your mobility, preventing you from sprinting, jumping, crouching and using any rune"
+                  ]
+                },
+                {
+                  "type": "added",
+                  "text": "The curse will take effect next week"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "order": 11,
